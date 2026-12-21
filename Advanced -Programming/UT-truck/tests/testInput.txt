@@ -1,0 +1,23 @@
+add_order Tehran Arak 50
+add_order Tehran Arak 30
+add_order Arak Tehran 70
+add_order Tehran Isfahan 80
+add_order Isfahan Tehran 60
+
+track 1
+track 3
+
+load 1 Arak
+track 1
+track 2
+
+deliver 1
+track 1
+track 2
+
+load 2 Isfahan
+deliver 2
+
+recommend
+
+financial_report
