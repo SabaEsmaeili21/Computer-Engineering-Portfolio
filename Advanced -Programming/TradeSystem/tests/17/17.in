@@ -1,0 +1,10 @@
+sell_order AliReza 5 Foolad 60
+sell_order Dorna 2 Foolad 55
+buy_order Parisa 4 Foolad 45
+buy_order Babak 2 Foolad 40
+buy_order Ehsan 1 Foolad 40
+sell_order Dorna 2 Foolad 50
+report_company Foolad
+report_portfolio AliReza
+report_portfolio Parisa
+report_portfolio Dorna

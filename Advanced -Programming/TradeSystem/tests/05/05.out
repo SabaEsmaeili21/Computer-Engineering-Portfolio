@@ -1,0 +1,51 @@
+Order 1 queued.
+Order 2 queued.
+Order 3 queued.
+Order 4 matched with order 1.
+Order 5 queued.
+Order 6 queued.
+Order 7 matched with order 6.
+Order 8 matched with order 5.
+Nassaji report
+Current price: $45
+sell queue:
+(empty)
+buy queue:
+1. Shares: 3 - Price: $45 - ID: 2
+2. Shares: 1 - Price: $45 - ID: 3
+Mapna report
+Current price: $90
+sell queue:
+(empty)
+buy queue:
+(empty)
+Order 9 queued.
+Order 10 queued.
+Order 11 queued.
+Foolad report
+Current price: $50
+sell queue:
+1. Shares: 2 - Price: $50 - ID: 11
+buy queue:
+1. Shares: 1 - Price: $50 - ID: 9
+2. Shares: 1 - Price: $50 - ID: 10
+Kaveh Portfolio
+Total free assets: $8530
+Free credit: $6090
+Locked credit: $0
+Free shares:
+1. Foolad: 25
+2. Khodro: 8
+3. Mapna: 6
+4. Nassaji: 2
+Locked shares:
+(empty)
+Taha Portfolio
+Total free assets: $685
+Free credit: $310
+Locked credit: $0
+Free shares:
+1. GolGohar: 1
+2. Nassaji: 7
+Locked shares:
+(empty)

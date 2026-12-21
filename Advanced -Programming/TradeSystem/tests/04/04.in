@@ -1,0 +1,16 @@
+buy_order kourosh 5 GolGohar 60
+sell_order kourosh 5 GolGohar 60
+buy_order Gelareh 3 Khodro 70
+sell_order Gelareh 3 Khodro 70
+buy_order Parisa 4 GolGohar 60
+sell_order Parisa 2 Petroshimi 30
+sell_order Parisa 3 Petroshimi 30
+buy_order Vida 3 Mapna 90
+buy_order Vida 2 Mapna 90
+report_portfolio Gelareh
+report_portfolio Parisa
+cancel_order 4
+buy_order Parisa 2 Petroshimi 30
+report_company Petroshimi
+report_company Khodro
+report_portfolio kourosh

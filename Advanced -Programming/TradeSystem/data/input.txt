@@ -1,0 +1,40 @@
+register Kaveh 100
+register Arya 5000
+sell_order Ehsan 5 GolGohar 60
+sell_order Jaleh 1 GolGohar 60
+sell_order Mohsen 5 GolGohar 60
+buy_order Arya 5 GolGohar 60
+buy_order Arya 5 GolGohar 60
+buy_order Arya 1 GolGohar 60
+report_company GolGohar
+sell_order Arya 10 GolGohar 65
+sell_order Arya 2 GolGohar 65
+sell_order Arya 1 GolGohar 65
+cancel_order 5
+cancel_order 1
+buy_order Ehsan 1 GolGohar 65
+sell_order Ehsan 1 Foolad 50
+buy_order Babak 1 Foolad 50
+report_portfolio Ehsan
+report_portfolio Arya
+report_portfolio Babak
+buy_order Gelareh 10 Khodro 70
+sell_order Gelareh 2 Khodro 70
+buy_order Kaveh 10 Khodro 70
+sell_order Gelareh 1 Mapna 90
+buy_order Arya 1 Mapna 90
+report_company Khodro
+cancel_order 8
+report_company Khodro
+sell_order Kaveh 8 Khodro 70
+cancel_order 9
+sell_order Kaveh 8 Khodro 70
+buy_order Mohsen 8 Khodro 70
+report_portfolio Mohsen
+report_portfolio Gelareh
+report_portfolio Kaveh
+buy_order Ehsan 10 Nassaji 45
+cancel_order 6
+buy_order Ehsan 7 Nassaji 50
+report_portfolio Ehsan
+report_portfolio Arya

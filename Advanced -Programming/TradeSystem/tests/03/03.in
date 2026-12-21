@@ -1,0 +1,15 @@
+sell_order AliReza 3 Foolad 50
+sell_order AliReza 4 Foolad 50
+sell_order AliReza 4 Foolad 50
+buy_order Sara 7 Foolad 50
+buy_order Kaveh 3 Foolad 50
+buy_order Mohsen 2 Foolad 50
+sell_order Dorna 3 Foolad 50
+report_portfolio AliReza
+report_portfolio Sara
+report_company Foolad
+sell_order Ehsan 2 GolGohar 60
+buy_order kourosh 2 GolGohar 60
+sell_order Ehsan 1 Foolad 50
+report_portfolio Ehsan
+report_company GolGohar

@@ -1,0 +1,121 @@
+Kaveh already exists.
+Arya registered successfully.
+Order 1 queued.
+Order 2 queued.
+Order 3 queued.
+Order 4 matched with order 1.
+Order 5 matched with order 3.
+Order 6 matched with order 2.
+GolGohar report
+Current price: $60
+sell queue:
+(empty)
+buy queue:
+(empty)
+Order 7 queued.
+Insufficient free shares.
+Order 8 queued.
+Order 5 not found.
+Order 1 not found.
+Order 9 matched with order 8.
+Order 10 queued.
+Order 11 matched with order 10.
+Ehsan Portfolio
+Total free assets: $350
+Free credit: $285
+Locked credit: $0
+Free shares:
+1. GolGohar: 1
+Locked shares:
+(empty)
+Arya Portfolio
+Total free assets: $4405
+Free credit: $4405
+Locked credit: $0
+Free shares:
+(empty)
+Locked shares:
+(empty)
+Babak Portfolio
+Total free assets: $480
+Free credit: $250
+Locked credit: $0
+Free shares:
+1. Foolad: 1
+2. Mapna: 2
+Locked shares:
+(empty)
+Order 12 queued.
+Gelareh already has a buy order queued for Khodro.
+Order 13 queued.
+Order 14 queued.
+Order 15 matched with order 14.
+Khodro report
+Current price: $70
+sell queue:
+(empty)
+buy queue:
+1. Shares: 10 - Price: $70 - ID: 12
+2. Shares: 10 - Price: $70 - ID: 13
+Order 8 not found.
+Khodro report
+Current price: $70
+sell queue:
+(empty)
+buy queue:
+1. Shares: 10 - Price: $70 - ID: 12
+2. Shares: 10 - Price: $70 - ID: 13
+Kaveh already has a buy order queued for Khodro.
+Order 9 not found.
+Kaveh already has a buy order queued for Khodro.
+Order 16 queued.
+Mohsen Portfolio
+Total free assets: $16075
+Free credit: $11740
+Locked credit: $560
+Free shares:
+1. Foolad: 5
+2. GolGohar: 25
+3. Mobarakeh: 12
+4. TractorSazi: 15
+Locked shares:
+(empty)
+Gelareh Portfolio
+Total free assets: $4500
+Free credit: $3390
+Locked credit: $700
+Free shares:
+1. Khodro: 12
+2. Mapna: 3
+Locked shares:
+(empty)
+Kaveh Portfolio
+Total free assets: $7830
+Free credit: $5300
+Locked credit: $700
+Free shares:
+1. Foolad: 25
+2. Khodro: 8
+3. Mapna: 6
+4. Nassaji: 4
+Locked shares:
+(empty)
+Insufficient free credit.
+Order 6 not found.
+Insufficient free credit.
+Ehsan Portfolio
+Total free assets: $350
+Free credit: $285
+Locked credit: $0
+Free shares:
+1. GolGohar: 1
+Locked shares:
+(empty)
+Arya Portfolio
+Total free assets: $4405
+Free credit: $4315
+Locked credit: $0
+Free shares:
+1. Mapna: 1
+Locked shares:
+(empty)

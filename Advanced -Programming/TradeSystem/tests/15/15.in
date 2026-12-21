@@ -1,0 +1,10 @@
+register Sadegh 500
+register Babak 100
+buy_order Sadegh 3 Foolad 50
+buy_order Sadegh 10 Foolad 50
+sell_order Dorna 3 Foolad 50
+sell_order Dorna 1 Foolad 50
+sell_order Ehsan 5 GolGohar 65
+cancel_order 3
+report_portfolio Sadegh
+report_company Foolad

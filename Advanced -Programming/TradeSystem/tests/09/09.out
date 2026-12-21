@@ -1,0 +1,31 @@
+Order 1 queued.
+Order 2 queued.
+Order 3 queued.
+Petroshimi report
+Current price: $30
+sell queue:
+1. Shares: 5 - Price: $25 - ID: 2
+2. Shares: 3 - Price: $30 - ID: 1
+3. Shares: 1 - Price: $30 - ID: 3
+buy queue:
+(empty)
+Order 4 matched with order 2.
+Order 5 queued.
+Order 6 matched with order 3.
+Canceled order 1.
+Petroshimi report
+Current price: $30
+sell queue:
+(empty)
+buy queue:
+1. Shares: 2 - Price: $25 - ID: 5
+Order 7 matched with order 5.
+Parisa Portfolio
+Total free assets: $3555
+Free credit: $3050
+Locked credit: $0
+Free shares:
+1. GolGohar: 8
+2. Petroshimi: 1
+Locked shares:
+(empty)

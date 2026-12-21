@@ -1,0 +1,52 @@
+Order 1 queued.
+Order 2 queued.
+Insufficient free shares.
+Order 3 queued.
+Order 4 matched with order 1.
+Order 5 queued.
+Order 6 queued.
+AliReza Portfolio
+Total free assets: $5890
+Free credit: $5150
+Locked credit: $0
+Free shares:
+1. Foolad: 3
+2. Khodro: 5
+3. Petroshimi: 8
+Locked shares:
+1. Foolad: 4
+Sara Portfolio
+Total free assets: $12350
+Free credit: $8650
+Locked credit: $350
+Free shares:
+1. Foolad: 10
+2. Mobarakeh: 15
+3. TractorSazi: 20
+Locked shares:
+(empty)
+Foolad report
+Current price: $50
+sell queue:
+1. Shares: 4 - Price: $50 - ID: 2
+2. Shares: 3 - Price: $50 - ID: 6
+buy queue:
+1. Shares: 7 - Price: $50 - ID: 3
+2. Shares: 2 - Price: $50 - ID: 5
+Order 7 queued.
+Order 8 matched with order 7.
+Order 9 queued.
+Ehsan Portfolio
+Total free assets: $300
+Free credit: $120
+Locked credit: $0
+Free shares:
+1. GolGohar: 3
+Locked shares:
+1. Foolad: 1
+GolGohar report
+Current price: $60
+sell queue:
+(empty)
+buy queue:
+(empty)

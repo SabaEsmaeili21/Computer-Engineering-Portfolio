@@ -1,0 +1,12 @@
+register Afra 1000
+register AliReza 2000
+register Afra 1500
+sell_order Dorna 2 Foolad 50
+buy_order Afra 2 Foolad 50
+buy_order Babak 1 Mapna 90
+sell_order Babak 1 Mapna 90
+report_portfolio Dorna
+report_portfolio Babak
+buy_order Laleh 1 Petroshimi 30
+sell_order Laleh 1 Petroshimi 30
+report_company Foolad

@@ -1,0 +1,103 @@
+Order 1 queued.
+Order 2 matched with order 1.
+Order 3 queued.
+Order 4 matched with order 3.
+Order 5 queued.
+Order 6 queued.
+Insufficient free shares.
+Order 7 queued.
+Order 8 queued.
+Order 9 matched with order 8.
+Order 10 queued.
+Order 11 matched with order 10.
+Order 12 not found.
+Order 12 queued.
+Order 13 queued.
+Order 14 matched with order 13.
+Order 15 queued.
+Order 16 matched with order 15.
+kourosh Portfolio
+Total free assets: $13525
+Free credit: $9705
+Locked credit: $0
+Free shares:
+1. GolGohar: 28
+2. Mobarakeh: 15
+3. TractorSazi: 8
+Locked shares:
+(empty)
+Kaveh Portfolio
+Total free assets: $8530
+Free credit: $6000
+Locked credit: $0
+Free shares:
+1. Foolad: 25
+2. Khodro: 8
+3. Mapna: 6
+4. Nassaji: 4
+Locked shares:
+(empty)
+Sara Portfolio
+Total free assets: $12400
+Free credit: $8700
+Locked credit: $300
+Free shares:
+1. Foolad: 10
+2. Mobarakeh: 15
+3. TractorSazi: 20
+Locked shares:
+(empty)
+Parisa Portfolio
+Total free assets: $3460
+Free credit: $2700
+Locked credit: $150
+Free shares:
+1. GolGohar: 8
+2. Petroshimi: 8
+Locked shares:
+(empty)
+Vida Portfolio
+Total free assets: $2620
+Free credit: $2270
+Locked credit: $0
+Free shares:
+1. Khodro: 2
+2. Petroshimi: 7
+Locked shares:
+(empty)
+GolGohar report
+Current price: $65
+sell queue:
+(empty)
+buy queue:
+(empty)
+Foolad report
+Current price: $50
+sell queue:
+1. Shares: 2 - Price: $50 - ID: 5
+buy queue:
+(empty)
+Khodro report
+Current price: $70
+sell queue:
+1. Shares: 4 - Price: $70 - ID: 6
+buy queue:
+(empty)
+TractorSazi report
+Current price: $100
+sell queue:
+(empty)
+buy queue:
+1. Shares: 3 - Price: $100 - ID: 7
+Petroshimi report
+Current price: $30
+sell queue:
+(empty)
+buy queue:
+1. Shares: 5 - Price: $30 - ID: 12
+Mapna report
+Current price: $90
+sell queue:
+(empty)
+buy queue:
+(empty)

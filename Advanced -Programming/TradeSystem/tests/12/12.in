@@ -1,0 +1,34 @@
+register NewUser 1500
+register NewUser 200
+sell_order NewUser 2 Foolad 50
+buy_order NewUser 3 Foolad 60
+sell_order Kaveh 3 Foolad 50
+buy_order Sara 3 Foolad 50
+buy_order AliReza 2 Foolad 50
+sell_order Mohsen 2 Foolad 50
+buy_order Sara 5 Foolad 55
+sell_order Kaveh 5 Foolad 55
+cancel_order 1
+sell_order NewUser 3 Foolad 55
+buy_order NewUser 3 Foolad 50
+report_company Foolad
+sell_order Kaveh 3 Foolad 50
+report_portfolio NewUser
+report_company Khodro
+sell_order Gelareh 5 Khodro 80
+buy_order Ramin 2 Khodro 80
+sell_order Ramin 1 Khodro 80
+buy_order Gelareh 5 Khodro 80
+cancel_order 10
+cancel_order 11
+sell_order Ramin 1 Khodro 90
+buy_order Vida 1 Khodro 90
+report_company Khodro
+report_portfolio Ramin
+buy_order Sara 10 Foolad 1000
+buy_order Sara 1 Foolad 60
+sell_order AliReza 1 Foolad 60
+report_company Foolad
+register Another 0
+buy_order Another 1 TractorSazi 100
+report_portfolio Another

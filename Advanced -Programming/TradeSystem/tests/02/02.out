@@ -1,0 +1,32 @@
+Afra registered successfully.
+Order 1 queued.
+Order 2 matched with order 1.
+Order 1 not found.
+Insufficient free credit.
+Insufficient free shares.
+GolGohar report
+Current price: $60
+sell queue:
+(empty)
+buy queue:
+(empty)
+Afra Portfolio
+Total free assets: $500
+Free credit: $500
+Locked credit: $0
+Free shares:
+(empty)
+Locked shares:
+(empty)
+AliReza Portfolio
+Total free assets: $6140
+Free credit: $5000
+Locked credit: $0
+Free shares:
+1. Foolad: 10
+2. Khodro: 5
+3. Petroshimi: 8
+Locked shares:
+(empty)
+Order 3 queued.
+Jaleh already has a buy order queued for GolGohar.

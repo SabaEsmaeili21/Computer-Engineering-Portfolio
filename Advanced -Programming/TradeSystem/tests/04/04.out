@@ -1,0 +1,51 @@
+Order 1 queued.
+kourosh already has a buy order queued for GolGohar.
+Order 2 queued.
+Gelareh already has a buy order queued for Khodro.
+Order 3 queued.
+Order 4 queued.
+Insufficient free shares.
+Order 5 queued.
+Order 6 queued.
+Gelareh Portfolio
+Total free assets: $4990
+Free credit: $3790
+Locked credit: $210
+Free shares:
+1. Khodro: 12
+2. Mapna: 4
+Locked shares:
+(empty)
+Parisa Portfolio
+Total free assets: $3270
+Free credit: $2760
+Locked credit: $240
+Free shares:
+1. GolGohar: 8
+2. Petroshimi: 1
+Locked shares:
+1. Petroshimi: 2
+Canceled order 4.
+Order 7 queued.
+Petroshimi report
+Current price: $30
+sell queue:
+(empty)
+buy queue:
+1. Shares: 2 - Price: $30 - ID: 7
+Khodro report
+Current price: $70
+sell queue:
+(empty)
+buy queue:
+1. Shares: 3 - Price: $70 - ID: 2
+kourosh Portfolio
+Total free assets: $13100
+Free credit: $9700
+Locked credit: $300
+Free shares:
+1. GolGohar: 20
+2. Mobarakeh: 15
+3. TractorSazi: 10
+Locked shares:
+(empty)

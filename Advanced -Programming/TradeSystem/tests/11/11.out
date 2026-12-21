@@ -1,0 +1,28 @@
+Order 1 queued.
+Order 2 queued.
+Order 3 matched with order 1.
+Foolad report
+Current price: $50
+sell queue:
+(empty)
+buy queue:
+1. Shares: 5 - Price: $50 - ID: 2
+Order 4 queued.
+Order 5 matched with order 4.
+Order 4 not found.
+AliReza Portfolio
+Total free assets: $6165
+Free credit: $4750
+Locked credit: $0
+Free shares:
+1. Foolad: 15
+2. Khodro: 5
+3. Petroshimi: 8
+Locked shares:
+(empty)
+Foolad report
+Current price: $55
+sell queue:
+(empty)
+buy queue:
+1. Shares: 5 - Price: $50 - ID: 2

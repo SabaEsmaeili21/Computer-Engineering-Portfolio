@@ -1,0 +1,10 @@
+report_company Petroshimi
+report_portfolio Laleh
+sell_order Parisa 1 Petroshimi 40
+buy_order AliReza 1 Petroshimi 40
+report_company Petroshimi
+report_portfolio Laleh
+sell_order Farshid 5 Petroshimi 25
+buy_order Babak 5 Petroshimi 25
+report_company Petroshimi
+report_portfolio Laleh

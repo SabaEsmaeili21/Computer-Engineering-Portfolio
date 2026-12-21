@@ -1,0 +1,10 @@
+register Mahdiyar 500
+sell_order Mahdiyar 4 Nassaji 50
+buy_order Mahdiyar 4 Foolad 50
+sell_order AliReza 4 Foolad 50
+report_portfolio Mahdiyar
+report_company Foolad
+buy_order Sara 2 Foolad 60
+report_company Foolad
+sell_order Mahdiyar 2 Foolad 60
+report_portfolio Mahdiyar

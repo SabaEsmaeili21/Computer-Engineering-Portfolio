@@ -1,0 +1,9 @@
+buy_order AliReza 5 Foolad 50
+buy_order Kaveh 5 Foolad 50
+sell_order Mohsen 5 Foolad 50
+report_company Foolad
+sell_order Sara 5 Foolad 55
+buy_order Omid 5 Foolad 55
+cancel_order 4
+report_portfolio AliReza
+report_company Foolad

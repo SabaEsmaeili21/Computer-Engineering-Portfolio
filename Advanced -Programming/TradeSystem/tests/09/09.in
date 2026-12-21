@@ -1,0 +1,11 @@
+sell_order Parisa 3 Petroshimi 30
+sell_order Farshid 5 Petroshimi 25
+sell_order Laleh 1 Petroshimi 30
+report_company Petroshimi
+buy_order Sara 5 Petroshimi 25
+buy_order AliReza 2 Petroshimi 25
+buy_order Sara 1 Petroshimi 30
+cancel_order 1
+report_company Petroshimi
+sell_order Parisa 2 Petroshimi 25
+report_portfolio Parisa

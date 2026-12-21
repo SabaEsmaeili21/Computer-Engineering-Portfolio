@@ -1,0 +1,22 @@
+Sadegh registered successfully.
+Babak already exists.
+Order 1 queued.
+Insufficient free credit.
+Order 2 matched with order 1.
+Insufficient free shares.
+Order 3 queued.
+Canceled order 3.
+Sadegh Portfolio
+Total free assets: $500
+Free credit: $350
+Locked credit: $0
+Free shares:
+1. Foolad: 3
+Locked shares:
+(empty)
+Foolad report
+Current price: $50
+sell queue:
+(empty)
+buy queue:
+(empty)

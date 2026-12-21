@@ -1,0 +1,41 @@
+Order 1 queued.
+Order 2 queued.
+Order 3 queued.
+Order 4 queued.
+Insufficient free credit.
+Insufficient free shares.
+Foolad report
+Current price: $50
+sell queue:
+1. Shares: 2 - Price: $55 - ID: 2
+2. Shares: 5 - Price: $60 - ID: 1
+buy queue:
+1. Shares: 4 - Price: $45 - ID: 3
+2. Shares: 2 - Price: $40 - ID: 4
+AliReza Portfolio
+Total free assets: $5840
+Free credit: $5000
+Locked credit: $0
+Free shares:
+1. Foolad: 5
+2. Khodro: 5
+3. Petroshimi: 8
+Locked shares:
+1. Foolad: 5
+Parisa Portfolio
+Total free assets: $3390
+Free credit: $2820
+Locked credit: $180
+Free shares:
+1. GolGohar: 8
+2. Petroshimi: 3
+Locked shares:
+(empty)
+Dorna Portfolio
+Total free assets: $250
+Free credit: $200
+Locked credit: $0
+Free shares:
+1. Foolad: 1
+Locked shares:
+1. Foolad: 2

@@ -1,0 +1,34 @@
+Mahdiyar registered successfully.
+Insufficient free shares.
+Order 1 queued.
+Order 2 matched with order 1.
+Mahdiyar Portfolio
+Total free assets: $500
+Free credit: $300
+Locked credit: $0
+Free shares:
+1. Foolad: 4
+Locked shares:
+(empty)
+Foolad report
+Current price: $50
+sell queue:
+(empty)
+buy queue:
+(empty)
+Order 3 queued.
+Foolad report
+Current price: $50
+sell queue:
+(empty)
+buy queue:
+1. Shares: 2 - Price: $60 - ID: 3
+Order 4 matched with order 3.
+Mahdiyar Portfolio
+Total free assets: $540
+Free credit: $420
+Locked credit: $0
+Free shares:
+1. Foolad: 2
+Locked shares:
+(empty)

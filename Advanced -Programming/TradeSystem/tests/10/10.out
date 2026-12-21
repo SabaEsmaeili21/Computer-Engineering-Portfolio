@@ -1,0 +1,25 @@
+Order 1 queued.
+Order 2 queued.
+Order 3 matched with order 1.
+Order 4 matched with order 2.
+Order 5 queued.
+Order 6 queued.
+Order 7 matched with order 6.
+Foolad report
+Current price: $55
+sell queue:
+1. Shares: 3 - Price: $55 - ID: 5
+buy queue:
+(empty)
+Order 8 matched with order 5.
+Kaveh Portfolio
+Total free assets: $8680
+Free credit: $6575
+Locked credit: $0
+Free shares:
+1. Foolad: 15
+2. Khodro: 8
+3. Mapna: 6
+4. Nassaji: 4
+Locked shares:
+(empty)

@@ -1,0 +1,16 @@
+buy_order Taha 2 Nassaji 45
+buy_order Iman 3 Nassaji 45
+buy_order Farshid 1 Nassaji 45
+sell_order Kaveh 2 Nassaji 45
+buy_order Narges 2 Mapna 90
+buy_order Ramin 1 Mapna 90
+sell_order Babak 1 Mapna 90
+sell_order Gelareh 2 Mapna 90
+report_company Nassaji
+report_company Mapna
+buy_order Omid 1 Foolad 50
+buy_order Homa 1 Foolad 50
+sell_order AliReza 2 Foolad 50
+report_company Foolad
+report_portfolio Kaveh
+report_portfolio Taha

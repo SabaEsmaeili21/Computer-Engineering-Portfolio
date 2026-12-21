@@ -1,0 +1,8 @@
+sell_order Dorna 4 Foolad 60
+buy_order Dorna 6 Foolad 40
+buy_order Dorna 5 Foolad 40
+sell_order Dorna 2 Foolad 60
+cancel_order 1
+sell_order Dorna 2 Foolad 60
+report_portfolio Dorna
+register Dorna 300

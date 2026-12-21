@@ -1,0 +1,11 @@
+register Afra 500
+sell_order Omid 2 Foolad 55
+buy_order Homa 2 Foolad 55
+cancel_order 1
+buy_order Homa 2 Foolad 55
+sell_order Omid 2 Foolad 55
+report_company GolGohar
+report_portfolio Afra
+report_portfolio AliReza
+buy_order Jaleh 1 GolGohar 60
+sell_order Jaleh 1 GolGohar 60

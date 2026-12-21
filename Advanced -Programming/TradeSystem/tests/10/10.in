@@ -1,0 +1,10 @@
+sell_order Kaveh 5 Foolad 60
+sell_order Mohsen 5 Foolad 60
+buy_order Sara 5 Foolad 60
+buy_order Iman 5 Foolad 60
+sell_order Kaveh 3 Foolad 55
+sell_order Kaveh 2 Foolad 55
+buy_order Sara 2 Foolad 55
+report_company Foolad
+buy_order Gelareh 3 Foolad 55
+report_portfolio Kaveh

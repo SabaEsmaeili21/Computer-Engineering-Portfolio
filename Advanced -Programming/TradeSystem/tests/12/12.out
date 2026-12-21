@@ -1,0 +1,75 @@
+NewUser registered successfully.
+NewUser already exists.
+Insufficient free shares.
+Order 1 queued.
+Order 2 queued.
+Order 3 matched with order 2.
+Order 4 queued.
+Order 5 matched with order 4.
+Order 6 queued.
+Order 7 matched with order 6.
+Canceled order 1.
+Insufficient free shares.
+Order 8 queued.
+Foolad report
+Current price: $55
+sell queue:
+(empty)
+buy queue:
+1. Shares: 3 - Price: $50 - ID: 8
+Order 9 matched with order 8.
+NewUser Portfolio
+Total free assets: $1500
+Free credit: $1350
+Locked credit: $0
+Free shares:
+1. Foolad: 3
+Locked shares:
+(empty)
+Khodro report
+Current price: $70
+sell queue:
+(empty)
+buy queue:
+(empty)
+Order 10 queued.
+Order 11 queued.
+Ramin already has a buy order queued for Khodro.
+Gelareh already has a sell order queued for Khodro.
+Canceled order 10.
+Canceled order 11.
+Order 12 queued.
+Order 13 matched with order 12.
+Khodro report
+Current price: $90
+sell queue:
+(empty)
+buy queue:
+(empty)
+Ramin Portfolio
+Total free assets: $680
+Free credit: $590
+Locked credit: $0
+Free shares:
+1. Mapna: 1
+Locked shares:
+(empty)
+Insufficient free credit.
+Order 14 queued.
+Order 15 matched with order 14.
+Foolad report
+Current price: $60
+sell queue:
+(empty)
+buy queue:
+(empty)
+Another registered successfully.
+Insufficient free credit.
+Another Portfolio
+Total free assets: $0
+Free credit: $0
+Locked credit: $0
+Free shares:
+(empty)
+Locked shares:
+(empty)
