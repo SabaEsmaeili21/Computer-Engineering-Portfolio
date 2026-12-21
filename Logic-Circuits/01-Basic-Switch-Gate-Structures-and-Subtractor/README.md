@@ -77,6 +77,5 @@ Design and verification of a two-bit subtractor with a three-bit output.
 
 ---
 
-**Author:** [Your Name]  
+**Author:** Saba Esmaeili
 **University:** University of Tehran  
-**Major:** Computer Engineering
