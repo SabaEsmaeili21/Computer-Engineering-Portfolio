@@ -1,0 +1,25 @@
+
+9. Printing statistics.
+
+=== alu_hw ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1349        - wires
+     1610        - wire bits
+       22        - public wires
+      283        - public wire bits
+        9        - ports
+       56        - port bits
+     1348     5226 cells
+        2        -   $scopeinfo
+      604     2416   NAND
+      584     2336   NOR
+      158      474   NOT
+
+   Area for cell type $scopeinfo is unknown!
+
+   Chip area for module '\alu_hw': 5226.000000
+     of which used for sequential elements: 0.000000 (0.00%)
+

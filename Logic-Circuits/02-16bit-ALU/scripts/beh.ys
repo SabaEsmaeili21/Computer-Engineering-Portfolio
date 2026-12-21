@@ -1,0 +1,26 @@
+# Read SystemVerilog
+read_verilog -sv alu_beh.sv
+
+# Check hierarchy
+hierarchy -check -top alu_beh
+
+# Synthesis
+synth -top alu_beh -flatten -noabc
+
+# Technology mapping
+abc -liberty mycells.lib
+
+# Remove unused components
+clean
+
+# Read library definitions
+read_liberty -lib mycells.lib
+
+# Check circuit
+check -assert
+
+# Report gate utilization
+tee -o beh_report.txt stat -liberty mycells.lib
+
+# Generate netlist
+write_verilog -noattr -noexpr alu_beh_netlist.v

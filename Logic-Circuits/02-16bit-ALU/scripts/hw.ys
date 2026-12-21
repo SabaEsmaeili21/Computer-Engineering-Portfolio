@@ -1,0 +1,28 @@
+# Read all hardware modules
+read_verilog -sv adder18.sv
+read_verilog -sv div5_hw.sv
+read_verilog -sv alu_hw.sv
+
+# Check hierarchy
+hierarchy -check -top alu_hw
+
+# Generic synthesis
+synth -top alu_hw -flatten -noabc
+
+# Map to the professor's target library
+abc -liberty mycells.lib
+
+# Remove unused components
+clean
+
+# Load library definitions
+read_liberty -lib mycells.lib
+
+# Check the design
+check -assert
+
+# Generate statistics
+tee -o hw_report.txt stat -liberty mycells.lib
+
+# Export synthesized netlist
+write_verilog -noattr -noexpr alu_hw_netlist.v

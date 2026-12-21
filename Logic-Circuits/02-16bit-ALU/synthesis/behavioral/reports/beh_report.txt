@@ -1,0 +1,22 @@
+
+7. Printing statistics.
+
+=== alu_beh ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1678        - wires
+     1804        - wire bits
+       14        - public wires
+      140        - public wire bits
+        9        - ports
+       56        - port bits
+     1683     6553 cells
+      734     2936   NAND
+      770     3080   NOR
+      179      537   NOT
+
+   Chip area for module '\alu_beh': 6553.000000
+     of which used for sequential elements: 0.000000 (0.00%)
+

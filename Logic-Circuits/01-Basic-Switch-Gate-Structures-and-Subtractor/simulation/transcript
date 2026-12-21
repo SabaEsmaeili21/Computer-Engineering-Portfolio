@@ -1,0 +1,37 @@
+vlib hw_work
+
+vlog -work hw_work -sv adder18.sv div5_hw.sv alu_hw.sv
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:20:51 on Nov 29,2026
+# vlog -reportprogress 300 -work hw_work -sv adder18.sv div5_hw.sv alu_hw.sv 
+# ** Error: (vlog-7) Failed to open design unit file "adder18.sv" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 11:20:51 on Nov 29,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# C:/intelFPGA/20.1/modelsim_ase/win32aloem/vlog failed.
+
+vlog -work hw_work -sv +define+DUT=alu_hw alu_tb.sv
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:20:51 on Nov 29,2026
+# vlog -reportprogress 300 -work hw_work -sv "+define+DUT=alu_hw" alu_tb.sv 
+# ** Error: (vlog-7) Failed to open design unit file "alu_tb.sv" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 11:20:51 on Nov 29,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# C:/intelFPGA/20.1/modelsim_ase/win32aloem/vlog failed.
+
+vsim -voptargs=+acc hw_work.alu_tb
+# vsim -voptargs="+acc" hw_work.alu_tb 
+# Start time: 11:20:52 on Nov 29,2026
+# ** Error: (vsim-3170) Could not find 'alu_tb'.
+#         Searched libraries:
+#             D:/Saba/Term 3/Logical Circuits/project1/hw_work
+# Error loading design
+
+add wave -r sim:/alu_tb/*
+# End time: 11:20:53 on Nov 29,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 1
+# Unrecognized dataset prefix: sim
+
+run -all
+# No Design Loaded!

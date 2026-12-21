@@ -1,0 +1,715 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+115 (git sha1 ab83f23a2, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Executing script file `beh.ys' --
+
+1. Executing Verilog-2005 frontend: alu_beh.sv
+Parsing SystemVerilog input from `alu_beh.sv' to AST representation.
+Generating RTLIL representation for module `\alu_beh'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \alu_beh
+
+2.2. Analyzing design hierarchy..
+Top module:  \alu_beh
+Removed 0 unused modules.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \alu_beh
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \alu_beh
+Removed 0 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed 1 dead cases from process $alu_beh.sv:43$proc$2 in module alu_beh.
+Marked 4 switch rules as full_case in process $alu_beh.sv:43$proc$2 in module alu_beh.
+Removed a total of 1 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 12 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~4 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\alu_beh.$alu_beh.sv:43$proc$2'.
+     1/12: $3\ovf[0:0]
+     2/12: $4\outW[15:0]
+     3/12: $2\ovf[0:0]
+     4/12: $3\outW[15:0]
+     5/12: $1\ovf[0:0]
+     6/12: $2\outW[15:0]
+     7/12: $1\result[17:0]
+     8/12: $1\div5$func$alu_beh.sv:61$1.q[15:0]$10
+     9/12: $1\div5$func$alu_beh.sv:61$1.mag[15:0]$9
+    10/12: $1\div5$func$alu_beh.sv:61$1.x[15:0]$8
+    11/12: $1\div5$func$alu_beh.sv:61$1.$result[17:0]$7
+    12/12: $1\outW[15:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\alu_beh.\M' from process `\alu_beh.$alu_beh.sv:43$proc$2'.
+No latch inferred for signal `\alu_beh.\N' from process `\alu_beh.$alu_beh.sv:43$proc$2'.
+No latch inferred for signal `\alu_beh.\outW' from process `\alu_beh.$alu_beh.sv:43$proc$2'.
+No latch inferred for signal `\alu_beh.\zer' from process `\alu_beh.$alu_beh.sv:43$proc$2'.
+No latch inferred for signal `\alu_beh.\neg' from process `\alu_beh.$alu_beh.sv:43$proc$2'.
+No latch inferred for signal `\alu_beh.\grt' from process `\alu_beh.$alu_beh.sv:43$proc$2'.
+No latch inferred for signal `\alu_beh.\ovf' from process `\alu_beh.$alu_beh.sv:43$proc$2'.
+No latch inferred for signal `\alu_beh.\result' from process `\alu_beh.$alu_beh.sv:43$proc$2'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 4 empty switches in `\alu_beh.$alu_beh.sv:43$proc$2'.
+Removing empty process `alu_beh.$alu_beh.sv:43$proc$2'.
+Cleaned up 4 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+<suppressed ~19 debug messages>
+
+3.3. Executing CHECK pass (checking for obvious problems).
+Checking module alu_beh...
+Found and reported 0 problems.
+
+3.4. Executing FLATTEN pass (flatten design).
+
+3.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module alu_beh...
+Found and reported 0 problems.
+
+3.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+Removed 37 unused cells and 84 unused wires.
+<suppressed ~38 debug messages>
+
+3.8. Executing OPT pass (performing simple optimizations).
+
+3.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+
+3.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu_beh'.
+Computing hashes of 50 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Computing hashes of 42 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+<suppressed ~24 debug messages>
+Removed a total of 8 cells.
+
+3.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \alu_beh..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $alu_beh.sv:26$ternary$15: \inN -> { 1'0 \inN [14:0] }
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$65.
+    dead port 1/2 on $mux $procmux$59.
+    dead port 1/2 on $mux $procmux$53.
+    dead port 1/2 on $mux $procmux$51.
+    dead port 1/2 on $mux $procmux$44.
+    dead port 1/2 on $mux $procmux$42.
+Removed 6 multiplexer ports.
+<suppressed ~21 debug messages>
+
+3.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \alu_beh.
+    New ctrl vector for $pmux cell $procmux$73: { $auto$opt_reduce.cc:137:opt_pmux$128 $procmux$78_CMP $procmux$79_CMP $procmux$80_CMP $procmux$81_CMP }
+    New ctrl vector for $pmux cell $procmux$118: { $procmux$119_CMP $procmux$120_CMP $procmux$76_CMP $procmux$77_CMP $auto$opt_reduce.cc:137:opt_pmux$130 }
+  Optimizing cells in module \alu_beh.
+Performed a total of 2 changes.
+
+3.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu_beh'.
+Computing hashes of 38 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Removed a total of 0 cells.
+
+3.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~1 debug messages>
+
+3.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+
+3.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \alu_beh..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~15 debug messages>
+
+3.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \alu_beh.
+Performed a total of 0 changes.
+
+3.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu_beh'.
+Computing hashes of 38 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Removed a total of 0 cells.
+
+3.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+
+3.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+
+3.8.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.9. Executing FSM pass (extract and optimize FSM).
+
+3.9.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.9.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.9.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+
+3.9.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.9.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.9.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.9.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.10. Executing OPT pass (performing simple optimizations).
+
+3.10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+
+3.10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu_beh'.
+Computing hashes of 38 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Removed a total of 0 cells.
+
+3.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \alu_beh..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~15 debug messages>
+
+3.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \alu_beh.
+Performed a total of 0 changes.
+
+3.10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu_beh'.
+Computing hashes of 38 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Removed a total of 0 cells.
+
+3.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+
+3.10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+
+3.10.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.11. Executing WREDUCE pass (reducing word size of cells).
+Converting cell alu_beh.$alu_beh.sv:58$add$11 ($add) from unsigned to signed.
+Removed top 2 bits (of 18) from port A of cell alu_beh.$alu_beh.sv:58$add$11 ($add).
+Removed top 2 bits (of 18) from port B of cell alu_beh.$alu_beh.sv:58$add$11 ($add).
+Removed top 1 bits (of 18) from port Y of cell alu_beh.$alu_beh.sv:58$add$11 ($add).
+Converting cell alu_beh.$alu_beh.sv:58$add$12 ($add) from unsigned to signed.
+Removed top 1 bits (of 18) from port A of cell alu_beh.$alu_beh.sv:58$add$12 ($add).
+Removed top 16 bits (of 18) from port B of cell alu_beh.$alu_beh.sv:58$add$12 ($add).
+Removed top 15 bits (of 16) from port B of cell alu_beh.$alu_beh.sv:26$add$14 ($add).
+Removed top 1 bits (of 16) from port A of cell alu_beh.$alu_beh.sv:31$add$18 ($add).
+Removed top 2 bits (of 16) from port B of cell alu_beh.$alu_beh.sv:31$add$18 ($add).
+Removed top 4 bits (of 16) from port B of cell alu_beh.$alu_beh.sv:32$add$20 ($add).
+Removed top 8 bits (of 16) from port B of cell alu_beh.$alu_beh.sv:33$add$22 ($add).
+Removed top 3 bits (of 18) from port A of cell alu_beh.$alu_beh.sv:36$neg$24 ($neg).
+Converting cell alu_beh.$alu_beh.sv:36$neg$24 ($neg) from signed to unsigned.
+Removed top 1 bits (of 15) from port A of cell alu_beh.$alu_beh.sv:36$neg$24 ($neg).
+Removed top 2 bits (of 18) from port A of cell alu_beh.$alu_beh.sv:61$add$26 ($add).
+Converting cell alu_beh.$alu_beh.sv:63$add$27 ($add) from unsigned to signed.
+Removed top 2 bits (of 18) from port A of cell alu_beh.$alu_beh.sv:63$add$27 ($add).
+Removed top 16 bits (of 18) from port B of cell alu_beh.$alu_beh.sv:63$add$27 ($add).
+Removed top 1 bits (of 18) from port Y of cell alu_beh.$alu_beh.sv:63$add$27 ($add).
+Removed top 2 bits (of 18) from port A of cell alu_beh.$alu_beh.sv:65$mul$28 ($mul).
+Removed top 15 bits (of 18) from port B of cell alu_beh.$alu_beh.sv:65$mul$28 ($mul).
+Removed top 2 bits (of 18) from port B of cell alu_beh.$alu_beh.sv:78$gt$33 ($gt).
+Removed top 2 bits (of 18) from port B of cell alu_beh.$alu_beh.sv:84$lt$34 ($lt).
+Removed top 1 bits (of 3) from port B of cell alu_beh.$procmux$78_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell alu_beh.$procmux$79_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell alu_beh.$procmux$80_CMP0 ($eq).
+
+3.12. Executing PEEPOPT pass (run peephole optimizers).
+
+3.13. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+
+3.14. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module alu_beh:
+  creating $macc model for $alu_beh.sv:65$mul$28 ($mul).
+  creating $macc model for $alu_beh.sv:63$add$27 ($add).
+  creating $macc model for $alu_beh.sv:61$add$26 ($add).
+  creating $macc model for $alu_beh.sv:36$neg$24 ($neg).
+  creating $macc model for $alu_beh.sv:33$add$22 ($add).
+  creating $macc model for $alu_beh.sv:32$add$20 ($add).
+  creating $macc model for $alu_beh.sv:31$add$18 ($add).
+  creating $macc model for $alu_beh.sv:26$add$14 ($add).
+  creating $macc model for $alu_beh.sv:58$add$12 ($add).
+  creating $macc model for $alu_beh.sv:58$add$11 ($add).
+  merging $macc model for $alu_beh.sv:58$add$11 into $alu_beh.sv:58$add$12.
+  creating $alu model for $macc $alu_beh.sv:26$add$14.
+  creating $alu model for $macc $alu_beh.sv:31$add$18.
+  creating $alu model for $macc $alu_beh.sv:32$add$20.
+  creating $alu model for $macc $alu_beh.sv:33$add$22.
+  creating $alu model for $macc $alu_beh.sv:36$neg$24.
+  creating $alu model for $macc $alu_beh.sv:61$add$26.
+  creating $alu model for $macc $alu_beh.sv:63$add$27.
+  creating $macc cell for $alu_beh.sv:58$add$12: $auto$alumacc.cc:427:replace_macc$131
+  creating $macc cell for $alu_beh.sv:65$mul$28: $auto$alumacc.cc:427:replace_macc$132
+  creating $alu model for $alu_beh.sv:97$gt$36 ($gt): new $alu
+  creating $alu model for $alu_beh.sv:84$lt$34 ($lt): new $alu
+  creating $alu model for $alu_beh.sv:78$gt$33 ($gt): new $alu
+  creating $alu cell for $alu_beh.sv:78$gt$33: $auto$alumacc.cc:578:replace_alu$136
+  creating $alu cell for $alu_beh.sv:84$lt$34: $auto$alumacc.cc:578:replace_alu$149
+  creating $alu cell for $alu_beh.sv:97$gt$36: $auto$alumacc.cc:578:replace_alu$156
+  creating $alu cell for $alu_beh.sv:63$add$27: $auto$alumacc.cc:578:replace_alu$169
+  creating $alu cell for $alu_beh.sv:61$add$26: $auto$alumacc.cc:578:replace_alu$172
+  creating $alu cell for $alu_beh.sv:36$neg$24: $auto$alumacc.cc:578:replace_alu$175
+  creating $alu cell for $alu_beh.sv:33$add$22: $auto$alumacc.cc:578:replace_alu$178
+  creating $alu cell for $alu_beh.sv:32$add$20: $auto$alumacc.cc:578:replace_alu$181
+  creating $alu cell for $alu_beh.sv:31$add$18: $auto$alumacc.cc:578:replace_alu$184
+  creating $alu cell for $alu_beh.sv:26$add$14: $auto$alumacc.cc:578:replace_alu$187
+  created 10 $alu and 2 $macc cells.
+
+3.15. Executing SHARE pass (SAT-based resource sharing).
+
+3.16. Executing OPT pass (performing simple optimizations).
+
+3.16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+<suppressed ~2 debug messages>
+
+3.16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu_beh'.
+Computing hashes of 50 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Removed a total of 0 cells.
+
+3.16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \alu_beh..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~15 debug messages>
+
+3.16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \alu_beh.
+Performed a total of 0 changes.
+
+3.16.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu_beh'.
+Computing hashes of 50 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Removed a total of 0 cells.
+
+3.16.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+Removed 2 unused cells and 5 unused wires.
+<suppressed ~3 debug messages>
+
+3.16.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+
+3.16.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \alu_beh..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~15 debug messages>
+
+3.16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \alu_beh.
+Performed a total of 0 changes.
+
+3.16.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu_beh'.
+Computing hashes of 48 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Removed a total of 0 cells.
+
+3.16.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+
+3.16.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+
+3.16.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.17. Executing MEMORY pass.
+
+3.17.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.17.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.17.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.17.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.17.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.17.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+
+3.17.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.17.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+
+3.17.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+
+3.19. Executing OPT pass (performing simple optimizations).
+
+3.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+<suppressed ~4 debug messages>
+
+3.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu_beh'.
+Computing hashes of 62 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Removed a total of 0 cells.
+
+3.19.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.19.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+Removed 17 unused cells and 18 unused wires.
+<suppressed ~18 debug messages>
+
+3.19.5. Finished fast OPT passes.
+
+3.20. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.21. Executing OPT pass (performing simple optimizations).
+
+3.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+
+3.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu_beh'.
+Computing hashes of 45 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Removed a total of 0 cells.
+
+3.21.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \alu_beh..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~14 debug messages>
+
+3.21.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \alu_beh.
+Performed a total of 0 changes.
+
+3.21.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu_beh'.
+Computing hashes of 45 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Removed a total of 0 cells.
+
+3.21.6. Executing OPT_SHARE pass.
+
+3.21.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.21.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+
+3.21.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+
+3.21.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.22. Executing TECHMAP pass (map to technology primitives).
+
+3.22.1. Executing Verilog-2005 frontend: C:\Users\Saba\Downloads\oss-cad-suite-windows-x64-20261125\oss-cad-suite\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\Users\Saba\Downloads\oss-cad-suite-windows-x64-20261125\oss-cad-suite\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.22.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \inM (16 bits, signed)
+  add \inN (16 bits, signed)
+  add { 1'0 \inC } (2 bits, signed)
+  packed 1 (1) bits / 1 words into adder tree
+  add \inM * 3'011 (16x3 bits, signed)
+Using template $paramod$ff0178cc1d5e4357e3291991720c393d6d4ad8c3\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $logic_not.
+Using template $paramod$af987c41eb15cea3e227fb6b88cf36e74f01ad31\_90_alu for cells of type $alu.
+Using template $paramod$d4c0c20b0ee59f495e14575c4397dc0a6dd9e8e6\_90_alu for cells of type $alu.
+Using template $paramod$55ae4340433dc30a1848dc3e4088c1fb49ccc472\_90_alu for cells of type $alu.
+Using template $paramod$c03664515da53280e2d50729ff6f8bcadc230d24\_90_alu for cells of type $alu.
+Using template $paramod$562235338bc4e01512fd2b8435460d72a9dbbfca\_90_alu for cells of type $alu.
+Using template $paramod$43e4b6e86c7d753773e473eb3ca9da3137a4ec01\_90_alu for cells of type $alu.
+Using template $paramod$1f812f0514ea3255703342654e053e2c502325cc\_90_alu for cells of type $alu.
+Using template $paramod$39169e4e3837ce09a0aa1e33a227a43e707bd05f\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pmux.
+Using extmapper simplemap for cells of type $eq.
+Using template $paramod$2af30114e9bd4ccb04dad757b3f0a8f6bf0615b0\_90_alu for cells of type $alu.
+Using template $paramod$12350b8c8422a70d10b7db4eaae1202a7148b784\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010010 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010001 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~1657 debug messages>
+
+3.23. Executing OPT pass (performing simple optimizations).
+
+3.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module alu_beh.
+<suppressed ~1421 debug messages>
+
+3.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\alu_beh'.
+Computing hashes of 1580 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Computing hashes of 1452 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Computing hashes of 1440 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Computing hashes of 1433 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+Computing hashes of 1432 cells of `\alu_beh'.
+Finding duplicate cells in `\alu_beh'.
+<suppressed ~444 debug messages>
+Removed a total of 148 cells.
+
+3.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \alu_beh..
+Removed 167 unused cells and 835 unused wires.
+<suppressed ~168 debug messages>
+
+3.23.5. Finished fast OPT passes.
+
+3.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `alu_beh'. Setting top module to alu_beh.
+
+3.24.1. Analyzing design hierarchy..
+Top module:  \alu_beh
+
+3.24.2. Analyzing design hierarchy..
+Top module:  \alu_beh
+Removed 0 unused modules.
+
+3.25. Printing statistics.
+
+=== alu_beh ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      576 wires
+     1601 wire bits
+       15 public wires
+      158 public wire bits
+        9 ports
+       56 port bits
+     1265 cells
+      545   $_AND_
+      114   $_MUX_
+       63   $_NOT_
+      287   $_OR_
+      256   $_XOR_
+
+3.26. Executing CHECK pass (checking for obvious problems).
+Checking module alu_beh...
+Found and reported 0 problems.
+
+4. Executing ABC pass (technology mapping using ABC).
+
+4.1. Summary of detected clock domains:
+  1265 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+4.2. Extracting gate netlist of module `\alu_beh' to `<abc-temp-dir>/input.blif'..
+Warning: ABC: merged SCL conversion failed, falling back to liberty format
+ABC: conversion output:
+'C:\Users\Saba\Downloads\oss-cad-suite-windows-x64-20261125\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+
+operable program or batch file.
+
+Warning: ABC: Merged scl conversion failed, using liberty format
+No matching clock domain found. Not extracting any FF cells.
+
+4.2.1. Executed ABC.
+Extracted 1265 gates and 1303 wires to a netlist network with 36 inputs and 19 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w D:\Saba\Term 3\Logical Circuits\project2/mycells.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.00 sec
+ABC: Warning: Templates are not defined.
+ABC: Liberty parser cannot read "time_unit".  Assuming   time_unit : "1ns".
+ABC: Liberty parser cannot read "capacitive_load_unit". Assuming   capacitive_load_unit(1, pf).
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_PP0".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_PP1".
+ABC: Library "demo" from "D:\Saba\Term 3\Logical Circuits\project2/mycells.lib" has 4 cells (3 skipped: 3 seq; 0 tri-state; 0 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.00 sec
+ABC: Memory =    0.00 MB. Time =     0.00 sec
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.2.2. Re-integrating ABC results.
+ABC RESULTS:              NAND cells:      734
+ABC RESULTS:               NOR cells:      770
+ABC RESULTS:               NOT cells:      179
+ABC RESULTS:        internal signals:     1248
+ABC RESULTS:           input signals:       36
+ABC RESULTS:          output signals:       19
+Removing temp directory.
+Removing global temp directory.
+Removed 0 unused cells and 617 unused wires.
+
+5. Executing Liberty frontend: mycells.lib
+Imported 7 cell types from liberty file.
+
+6. Executing CHECK pass (checking for obvious problems).
+Checking module alu_beh...
+Found and reported 0 problems.
+
+7. Printing statistics.
+
+=== alu_beh ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1678        - wires
+     1804        - wire bits
+       14        - public wires
+      140        - public wire bits
+        9        - ports
+       56        - port bits
+     1683     6553 cells
+      734     2936   NAND
+      770     3080   NOR
+      179      537   NOT
+
+   Chip area for module '\alu_beh': 6553.000000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+8. Executing Verilog backend.
+Dumping module `\alu_beh'.
+
+Warnings: 2 unique messages, 2 total
+End of script. Logfile hash: dfda9ee2a9
+Yosys 0.71+115 (git sha1 ab83f23a2, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 1% 22x opt_expr (0 sec), 1% 18x opt_clean (0 sec), ...
